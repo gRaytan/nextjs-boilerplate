@@ -13,7 +13,7 @@ export default function Home() {
           priority
         />
         <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="name tracking-[-.01em]">
+          <li className="mb-2 tracking-[-.01em]">
            Gil Raytan
           </li>
         </ol>
